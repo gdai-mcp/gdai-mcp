@@ -1,4 +1,4 @@
-<img src="https://gamedevs.ai/eazy-favicon.svg" alt="Eazy" width="64" height="64">
+<img src="./eazy.png" alt="Eazy" width="64" height="64">
 
 # GDAI MCP · Ask before you build.
 
